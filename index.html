@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="acik">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Düşünce Atlası</title>
+<meta name="description" content="Felsefe tarihini doğduğu coğrafya, siyaset ve ekonomiyle birlikte anlatan, çevrimdışı çalışan etkileşimli başvuru kaynağı.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23165a73'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='2'%3E%3Ccircle cx='16' cy='16' r='10'/%3E%3Cellipse cx='16' cy='16' rx='4.5' ry='10'/%3E%3Cpath d='M6 16h20'/%3E%3C/g%3E%3C/svg%3E">
+<script>
+/* Tema ve yazı boyu, sayfa boyanmadan önce uygulanır ki ekran parlamasın. */
+(function(){var k=document.documentElement;try{
+  var t=localStorage.getItem('atlas-tema');
+  if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'koyu':'acik';
+  k.setAttribute('data-tema',t);
+  var o=parseFloat(localStorage.getItem('atlas-yazi'));if(o>=0.8&&o<=1.5)k.style.setProperty('--olcek',o);
+}catch(e){}})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="atla" href="#icerik" id="atla">İçeriğe geç</a>
+
+<header class="ust" id="ust">
+  <div class="ust-ic">
+    <a class="marka" href="#/"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><ellipse cx="16" cy="16" rx="5.4" ry="12"/><path d="M4 16h24M6 9.6h20M6 22.4h20"/></svg><span>Düşünce Atlası</span></a>
+    <nav class="gezinme" id="gezinme" aria-label="Ana gezinme">
+      <a href="#/" data-yol="harita">Harita</a>
+      <a href="#/bolumler" data-yol="bolumler">Bölümler</a>
+      <a href="#/cizelge" data-yol="cizelge">Zaman çizelgesi</a>
+      <a href="#/ag" data-yol="ag">Etki ağı</a>
+      <a href="#/kavramlar" data-yol="kavramlar">Kavramlar</a>
+      <a href="#/karsilastir" data-yol="karsilastir">Karşılaştır</a>
+      <a href="#/dusunurler" data-yol="dusunurler">Düşünürler</a>
+      <a href="#/sozluk" data-yol="sozluk">Sözlük</a>
+    </nav>
+    <div class="araclar">
+      <button type="button" id="ara-ac" class="arac" aria-label="Atlasta ara" title="Atlasta ara (/)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+      <button type="button" id="yazi-kucult" class="arac yazi" aria-label="Yazıyı küçült" title="Yazıyı küçült">A−</button>
+      <button type="button" id="yazi-buyut" class="arac yazi" aria-label="Yazıyı büyüt" title="Yazıyı büyüt">A+</button>
+      <button type="button" id="tema" class="arac" aria-label="Temayı değiştir" title="Açık / koyu tema"><svg class="gunes" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><svg class="ay" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></button>
+      <button type="button" id="menu" class="arac" aria-label="Menüyü aç" aria-expanded="false" aria-controls="gezinme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div class="ilerleme" id="ilerleme" aria-hidden="true"><span></span></div>
+</header>
+
+<main id="icerik" tabindex="-1">
+  <noscript><p class="bos">Düşünce Atlası'nın çalışması için tarayıcıda JavaScript açık olmalı.</p></noscript>
+</main>
+
+<footer class="alt"><p>Mahmut Furkan KARAKAYA tarafından eğitim amaçlı oluşturulmuştur.</p><p class="alt-bag"><a href="#/hakkinda">Kaynaklar ve yöntem</a></p></footer>
+
+<dialog class="arama" id="arama" aria-label="Atlasta ara">
+  <form method="dialog"><input type="search" id="arama-kutu" placeholder="Düşünür, kavram, şehir, konu" autocomplete="off" aria-label="Arama sözcüğü"><button class="arac" aria-label="Aramayı kapat" value="kapat">✕</button></form>
+  <div id="arama-sonuc" class="arama-sonuc"></div>
+</dialog>
+<div class="balon" id="balon" role="dialog" aria-label="Kısa açıklama" hidden></div>
+
+<!-- Çekirdek -->
+<script src="motor/cekirdek.js"></script>
+<!-- Ortak veriler -->
+<script src="veri/harita-verisi.js"></script>
+<script src="veri/dusunurler.js"></script>
+<script src="veri/donemler.js"></script>
+<script src="veri/sozluk.js"></script>
+<script src="veri/kavramlar.js"></script>
+<script src="veri/karsilastirma.js"></script>
+<!-- Görsel araçlar -->
+<script src="motor/harita.js"></script>
+<script src="motor/gorseller.js"></script>
+<script src="motor/deneyler.js"></script>
+<script src="motor/araclar.js"></script>
+<!-- Bölümler -->
+<script src="veri/bolumler/01-eksen-cagi.js"></script>
+<script src="veri/bolumler/02-iyonya.js"></script>
+<script src="veri/bolumler/03-atina-sokrates.js"></script>
+<script src="veri/bolumler/04-platon.js"></script>
+<script src="veri/bolumler/05-aristoteles.js"></script>
+<script src="veri/bolumler/06-helenistik.js"></script>
+<script src="veri/bolumler/07-gec-antikcag.js"></script>
+<script src="veri/bolumler/08-bagdat.js"></script>
+<script src="veri/bolumler/09-gazzali-ibn-haldun.js"></script>
+<script src="veri/bolumler/10-manastir-universite.js"></script>
+<script src="veri/bolumler/11-aquinas-ockham.js"></script>
+<script src="veri/bolumler/12-ronesans.js"></script>
+<script src="veri/bolumler/13-akilcilik.js"></script>
+<script src="veri/bolumler/14-deneycilik.js"></script>
+<script src="veri/bolumler/15-aydinlanma.js"></script>
+<script src="veri/bolumler/16-kant.js"></script>
+<script src="veri/bolumler/17-hegel.js"></script>
+<script src="veri/bolumler/18-fabrika-cagi.js"></script>
+<script src="veri/bolumler/19-nietzsche.js"></script>
+<script src="veri/bolumler/20-osmanli-turkiye.js"></script>
+<script src="veri/bolumler/21-dil-bilim.js"></script>
+<script src="veri/bolumler/22-varolus.js"></script>
+<script src="veri/bolumler/23-iktidar-adalet.js"></script>
+<script src="veri/bolumler/24-bugun.js"></script>
+<!-- Uygulama -->
+<script src="app.js"></script>
+</body>
+</html>
