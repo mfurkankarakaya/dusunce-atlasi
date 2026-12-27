@@ -104,7 +104,7 @@
   /* 14 */
   K('hobbes','Thomas Hobbes',1588,1679,0,'Londra',51.51,-0.13,14,'Toplum sözleşmesi','İç savaşı gördü ve devleti korkunun çocuğu saydı: Güvenlik için haklarımızı egemene devrederiz.',['galileo','fbacon'],['aristoteles','descartes']);
   K('locke','John Locke',1632,1704,0,'Londra',51.51,-0.13,14,'Deneycilik, liberalizm','Zihin boş bir kâğıttır, onu deneyim doldurur. Yönetim, hakları korumazsa halk onu değiştirebilir.',['descartes','fbacon'],['descartes','hobbes']);
-  K('newton','Isaac Newton',1643,1727,0,'Cambridge',52.2,0.12,14,'Bilim devrimi','Göğü ve yeri aynı yasayla açıkladı; aydınlanmanın “her şey yasaya bağlıdır” güvenini doğurdu.',['galileo','descartes'],['descartes']);
+  K('newton','Isaac Newton',1643,1727,0,'Cambridge',52.2,0.12,14,'Bilim devrimi','Göğü ve yeri aynı yasayla açıkladı; Aydınlanma’nın “her şey yasaya bağlıdır” güvenini doğurdu.',['galileo','descartes'],['descartes']);
   K('berkeley','George Berkeley',1685,1753,0,'Dublin',53.35,-6.26,14,'Deneycilik, idealizm','Var olmak algılanmaktır. Maddeyi değil, algıdan bağımsız madde düşüncesini reddetti.',['locke','malebranche'],['locke']);
   K('hume','David Hume',1711,1776,0,'Edinburgh',55.95,-3.19,14,'Deneycilik, şüphecilik','Neden–sonuç bağının alışkanlık, benliğin algılar demeti, aklın tutkuların hizmetkârı olduğunu savundu.',['locke','berkeley','newton','sekstos'],['descartes']);
   /* 15 */
@@ -173,7 +173,7 @@
   K('rawls','John Rawls',1921,2002,0,'Cambridge (ABD)',42.37,-71.11,23,'Siyaset felsefesi','Adil kurallar, toplumda hangi yere düşeceğini bilmeyen insanların seçeceği kurallardır.',['kant','rousseau','locke'],['mill']);
   K('fanon','Frantz Fanon',1925,1961,0,'Cezayir',36.75,3.06,23,'Sömürgecilik eleştirisi','Martinikli psikiyatr. Sömürgeciliğin insanın kendine bakışını nasıl bozduğunu yazdı.',['sartre','hegel','marx']);
   K('foucault','Michel Foucault',1926,1984,0,'Paris',48.85,2.35,23,'İktidar çözümlemesi','İktidar yalnızca yasaklamaz, üretir: normal, hasta, suçlu dediğimiz insanları da.',['nietzsche','heidegger'],['sartre']);
-  K('habermas','Jürgen Habermas',1929,2026,0,'Frankfurt',50.11,8.68,23,'Eleştirel kuram','Demokrasiyi baskısız, gerekçeli konuşmaya dayandırdı; aydınlanmayı bitmemiş bir proje saydı.',['kant','adorno','peirce','marx'],['foucault','derrida']);
+  K('habermas','Jürgen Habermas',1929,2026,0,'Frankfurt',50.11,8.68,23,'Eleştirel kuram','Demokrasiyi baskısız, gerekçeli konuşmaya dayandırdı; Aydınlanma’yı bitmemiş bir proje saydı.',['kant','adorno','peirce','marx'],['foucault','derrida']);
   K('derrida','Jacques Derrida',1930,2004,0,'Paris',48.85,2.35,23,'Yapısöküm','Metinlerin bastırdığı karşıtlıkları açığa çıkardı: Anlam hiçbir zaman bütünüyle elde değildir.',['heidegger','husserl','nietzsche']);
   /* 24 */
   K('nishida','Nishida Kitaro',1870,1945,0,'Kyoto',35.01,135.77,24,'Kyoto Okulu','Zen deneyimi ile Batı felsefesini buluşturdu; özne ile nesnenin ayrılmadığı saf deneyimden başladı.',['james','hegel','nagarjuna']);

@@ -198,7 +198,7 @@
       var b = e.target.closest('button[data-k]'); if (!b) return;
       var li = b.closest('li'), q = v[+li.dataset.i], ok = +b.dataset.k === q.d;
       b.classList.add(ok ? 'isabet' : 'iska');
-      li.querySelector('.aciklama').innerHTML = ok ? S(q.a) : 'Bu değil. Bir daha dene.';
+      li.querySelector('.aciklama').innerHTML = ok ? S(q.a) : 'Bu değil. ' + (q.y && q.y[+b.dataset.k] ? S(q.y[+b.dataset.k]) + ' ' : '') + 'Bir daha dene.';
       if (ok) [].forEach.call(li.querySelectorAll('button'), function (x) { x.disabled = true; }); else b.disabled = true;
     });
   };

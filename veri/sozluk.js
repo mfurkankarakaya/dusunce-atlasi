@@ -10,9 +10,9 @@
   T('aklin-kurnazligi','Aklın kurnazlığı','Almanca: List der Vernunft','Hegel’e göre insanlar kendi çıkarları peşinde koşarken farkında olmadan tarihin daha geniş bir amacına hizmet eder.',17);
   T('analitik','Analitik yargı','Yunanca: analysis, çözme','Yüklemi, öznenin kavramında zaten bulunan yargı. “Bekârlar evli değildir” cümlesi yeni bir bilgi vermez, kavramı açar.',16);
   T('anamnesis','Anamnesis','Yunanca: anımsama','Platon’da öğrenmenin, ruhun önceden bildiğini hatırlaması olduğu öğretisi.',4);
-  T('antinomi','Antinomi','Yunanca: yasaların çatışması','İkisi de geçerli görünen gerekçelerle savunulabilen iki karşıt sav. Kant’a göre akıl, deneyimin sınırını aşınca bu çatışmalara düşer.',16);
+  T('antinomi','Antinomi','Yunanca: yasaların çatışması','İkisi de geçerli görünen gerekçelerle savunulabilen iki karşıt sav. Kant’a göre akıl, deneyimin sınırını aşınca bu çatışmalara düşer. Örnek: “Evrenin bir başlangıcı var” ile “başlangıcı yok”.',16);
   T('aporia','Aporia','Yunanca: yolsuzluk, çıkmaz','Bildiğini sandığı şeyi bilmediğini fark eden kişinin düştüğü verimli şaşkınlık.',3);
-  T('aracsal-akil','Araçsal akıl','','Verilmiş bir amaca en etkili yoldan ulaşmayı hesaplayan, ama amacın kendisini sorgulamayan akıl.',23);
+  T('aracsal-akil','Araçsal akıl','','Verilmiş bir amaca en etkili yoldan ulaşmayı hesaplayan, ama amacın kendisini sorgulamayan akıl. “Nasıl daha hızlı?” diye sorar, “Buna değer mi?” diye sormaz.',23);
   T('arkhe','Arkhe','Yunanca: başlangıç, ilke','Her şeyin kendisinden geldiği ilk madde ya da ilke. İlk doğa filozoflarının ana sorusu.',2);
   T('artideger','Artı değer','','Marx’a göre işçinin, ücretini karşılayan süreden sonra çalıştığı saatlerde ürettiği ve çalıştırana kalan değer.',18);
   T('asabiyet','Asabiyet','Arapça','İbn Haldun’da bir topluluğu birbirine bağlayan dayanışma ve aidiyet duygusu. Devlet kurar; lüks içinde çözülür.',9);
@@ -28,7 +28,7 @@
   T('cogito','Cogito','Latince: düşünüyorum','Descartes’ın “Düşünüyorum, öyleyse varım” ilkesinin kısa adı. Kuşkulanmak bile kuşkulananın varlığını gösterir.',13);
   T('daire-i-adliye','Daire-i adliye','Osmanlı Türkçesi: adalet dairesi','Adalet, halk, hazine, ordu ve devletin birbirine bağlı olduğunu anlatan eski Orta Doğu siyaset öğretisi.',20);
   T('deneycilik','Deneycilik (empirizm)','Yunanca: empeiria, deneyim','Bilginin temel kaynağının deneyim olduğu görüşü. Locke, Berkeley ve Hume ile anılır.',14);
-  T('determinizm','Determinizm (belirlenimcilik)','Latince: determinare','Her olayın, önceki nedenlerin zorunlu sonucu olduğu görüşü.');
+  T('determinizm','Determinizm (belirlenimcilik)','Latince: determinare','Her olayın, önceki nedenlerin zorunlu sonucu olduğu görüşü. Dizilmiş dominolar gibi: İlk taş düşünce sonuncunun ne zaman düşeceği bellidir.');
   T('deus-sive-natura','Tanrı ya da Doğa','Latince: Deus sive Natura','Spinoza’nın, var olan her şeyi tek bir tözün görünüşleri sayan formülü.',13);
   T('dil-oyunu','Dil oyunu','Almanca: Sprachspiel','Geç Wittgenstein’da sözcüklerin, içinde kullanıldıkları etkinlikle birlikte anlam kazandığını anlatan kavram: emir vermek, şaka yapmak, dua etmek ayrı oyunlardır.',21);
   T('diyalektik','Diyalektik','Yunanca: dialegesthai, konuşmak','Platon’da soru ve yanıtla ilkelere yükselme; Hegel’de düşüncenin ve tarihin çelişkiler içinden ilerlemesi; Marx’ta bu hareketin maddi yaşamda işlemesi.',17);
@@ -38,7 +38,7 @@
   T('duzalizm','Düalizm (ikicilik)','Latince: duo, iki','Gerçekliğin iki ayrı ilke ya da tözden oluştuğu görüşü. En bilinen örneği zihin–beden ayrımıdır.',13);
   T('eksen-cagi','Eksen Çağı','Almanca: Achsenzeit','Karl Jaspers’in, MÖ 800–200 arasında Çin, Hindistan, İran, Filistin ve Yunanistan’da birbirine koşut düşünsel atılımlar için önerdiği ad.',1);
   T('elenkhos','Elenkhos','Yunanca: sınama, çürütme','Sokrates’in, karşısındakinin görüşlerini sorularla birbirine çarptırarak çelişkiyi ortaya çıkarma yöntemi.',3);
-  T('epistemoloji','Epistemoloji (bilgi kuramı)','Yunanca: episteme, bilgi','Bilginin ne olduğunu, kaynağını ve sınırlarını araştıran felsefe dalı.');
+  T('epistemoloji','Epistemoloji (bilgi kuramı)','Yunanca: episteme, bilgi','Bilginin ne olduğunu, kaynağını ve sınırlarını araştıran felsefe dalı. Birine “Bunu nereden biliyorsun?” diye sorduğunda kapısındasın.');
   T('epokhe','Epokhe','Yunanca: durdurma','Yargıyı askıya alma. Antik şüphecilikte dinginliğe, Husserl’de görüneni saf hâliyle incelemeye götürür.',6);
   T('erdem-etigi','Erdem etiği','','Ahlakı kurallar ya da sonuçlar yerine karakter ve erdem üzerinden düşünen yaklaşım. Aristoteles’ten gelir, 20. yüzyılda yeniden canlanmıştır.',5);
   T('esari','Eş’arilik','','Tanrı’nın mutlak gücünü öne çıkaran, iyi ile kötünün Tanrı’nın buyruğuyla belirlendiğini savunan kelam okulu.',8);
@@ -46,7 +46,7 @@
   T('etik','Etik','Yunanca: ethos, alışkanlık','Nasıl yaşamamız ve davranmamız gerektiğini gerekçeleriyle inceleyen felsefe dalı.');
   T('eudaimonia','Eudaimonia','Yunanca','Aristoteles’te insanın yeteneklerini erdemle kullanarak serpildiği tam bir yaşam. “Mutluluk” diye çevrilir ama geçici bir duygu değildir.',5);
   T('faydacilik','Faydacılık (utilitarizm)','Latince: utilis, yararlı','Bir eylemin doğruluğunu, etkilenen herkesin mutluluğuna katkısıyla ölçen ahlak kuramı.',18);
-  T('fenomen','Fenomen (görünüş)','Yunanca: phainomenon','Kant’ta bir şeyin bize, uzay, zaman ve kategoriler içinde göründüğü hâli. Yanılsama demek değildir.',16);
+  T('fenomen','Fenomen (görünüş)','Yunanca: phainomenon','Kant’ta bir şeyin bize, uzay, zaman ve kategoriler içinde göründüğü hâli. Yanılsama demek değildir; masa sana göründüğü gibi gerçekten oradadır.',16);
   T('fenomenoloji','Fenomenoloji','Yunanca','Şeylerin bilince nasıl göründüğünü, önyargıları askıya alarak betimleyen yöntem. Husserl kurdu.',22);
   T('genel-irade','Genel irade','Fransızca: volonté générale','Rousseau’da yurttaşların ortak iyiye yönelen iradesi. Tek tek çıkarların toplamı olan “herkesin iradesi”nden farklıdır.',15);
   T('gorecilik','Görecilik (rölativizm)','','Doğrunun ya da iyinin kişiye, topluma ya da çağa göre değiştiği görüşü.',3);
@@ -54,7 +54,7 @@
   T('humanizm','Hümanizm','Latince: studia humanitatis','Rönesans’ta dil, edebiyat, tarih ve ahlak çalışmalarını antik kaynaklara dönerek yenileyen hareket. Bugün daha geniş olarak insanı merkeze alan görüşler için de kullanılır.',12);
   T('idea','İdea','Yunanca: eidos, idea: görünüş, biçim','Platon’da değişen şeylerin pay aldığı, değişmeyen ve ancak akılla kavranan örnek.',4);
   T('idealizm','İdealizm','','Gerçekliğin temelde zihinsel olduğunu ya da zihinden bağımsız düşünülemeyeceğini savunan görüşlerin ortak adı. Günlük dildeki “ülkücü” anlamından farklıdır.',17);
-  T('ideoloji','İdeoloji','Fransızca: idéologie','Marx’ta tarihsel ve çıkarlara bağlı bir düzeni doğal ve kaçınılmaz gösteren düşünceler bütünü.',18);
+  T('ideoloji','İdeoloji','Fransızca: idéologie','Marx’ta tarihsel ve çıkarlara bağlı bir düzeni doğal ve kaçınılmaz gösteren düşünceler bütünü. “Bu iş hep böyle gelmiş, böyle gider” sözü iyi bir ipucudur.',18);
   T('idol','İdol (put)','Latince: idola','Bacon’ın, zihni yanıltan yerleşik eğilimlere verdiği ad: soy, mağara, çarşı ve tiyatro putları.',12);
   T('isteme','İsteme','Almanca: Wille','Schopenhauer’a göre dünyanın görünüşlerinin ardındaki kör, amaçsız itki.',19);
   T('israk','İşrak','Arapça: doğuş, aydınlanma','Sühreverdi’nin, bilgiyi ve varlığı ışığın dereceleriyle açıklayan felsefesi.',9);
@@ -71,7 +71,7 @@
   T('li','Li','Çince: tören, görgü','Konfüçyüs’te insan ilişkilerini biçimlendiren törenler, nezaket kuralları ve bunların eğittiği duyarlık.',1);
   T('logos','Logos','Yunanca: söz, oran, akıl','Herakleitos’ta değişimin ölçüsü, Stoacılarda evrene işlemiş akıl, Philon ve Yuhanna İncili’nde Tanrı’nın sözü.',2);
   T('maat','Maat','Eski Mısır dili','Doğruluk, adalet ve evrenin düzeni. Ölünün kalbi, maat’ın tüyüyle tartılırdı.',1);
-  T('madde','Madde','Yunanca: hyle','Aristoteles’te biçim almaya elverişli olan. Modern felsefede yer kaplayan, fizikle incelenen gerçeklik.',5);
+  T('madde','Madde','Yunanca: hyle','Aristoteles’te biçim almaya elverişli olan. Modern felsefede yer kaplayan, fizikle incelenen gerçeklik. Aristoteles’in örneğinde heykelin tuncu maddedir.',5);
   T('maksim','Maksim','Almanca: Maxime','Kant’ta kişinin eylemine yön veren öznel kural: “Şu durumda şöyle yaparım.”',16);
   T('materyalizm','Materyalizm (maddecilik)','','Var olan her şeyin maddi olduğunu ya da maddeye dayandığını savunan görüş. Marx’ta ayrıca tarihi maddi üretimden başlayarak açıklama yöntemi.',18);
   T('metafizik','Metafizik','Yunanca: ta meta ta physika','Varlığın en genel yapısını, neden, zaman, olanak ve Tanrı gibi konuları inceleyen felsefe dalı. Adı, Aristoteles’in yapıtlarının fizikten sonra dizilmesinden gelir.');
@@ -81,7 +81,7 @@
   T('nomos','Nomos','Yunanca: yasa, töre','İnsanların koyduğu, yerden yere değişebilen düzen. Doğayı anlatan physis’in karşıtı.',3);
   T('nous','Nous','Yunanca: akıl, zihin','Anaksagoras’ta evreni düzene sokan güç, Aristoteles ve Plotinos’ta en yüksek kavrayış.',2);
   T('ockham-usturasi','Ockham’ın usturası','','Aynı olguyu eşit derecede iyi açıklayan görüşlerden, daha az varsayım gerektireni yeğleme ilkesi.',11);
-  T('ontoloji','Ontoloji (varlık felsefesi)','Yunanca: on, var olan','Neyin var olduğunu ve “var olmak”ın ne demek olduğunu inceleyen felsefe dalı.');
+  T('ontoloji','Ontoloji (varlık felsefesi)','Yunanca: on, var olan','Neyin var olduğunu ve “var olmak”ın ne demek olduğunu inceleyen felsefe dalı. Masa var; peki delik, sayı ya da söz verme de aynı biçimde var mı?');
   T('ontolojik-kanit','Ontolojik kanıt','','Tanrı’nın varlığını deneyime değil yalnızca Tanrı kavramına dayanarak kanıtlama girişimi. Anselm’den gelir, adını Kant koymuştur.',10);
   T('oz','Öz (mahiyet)','Arapça: mahiyet, “o nedir?”','Bir şeyi o şey yapan, tanımında dile gelen nitelikler.',8);
   T('ozerklik','Özerklik (otonomi)','Yunanca: autos, kendi; nomos, yasa','Kant’ta aklın kendi yasasını kendisinin koyması. Özgürlüğün ve insan onurunun temeli.',16);
@@ -102,10 +102,10 @@
   T('sudur','Sudur (taşma)','Arapça; Latince: emanatio','Varlıkların, güneşten ışığın yayılması gibi, ilk ilkeden derece derece çıkması. Plotinos, Farabi ve İbn Sina’da görülür.',7);
   T('suphecilik','Şüphecilik (kuşkuculuk)','Yunanca: skepsis, araştırma','Kesin bilginin olanağından kuşku duyan tutum. Kimi zaman bir yaşam biçimi, kimi zaman bir yöntemdir.',6);
   T('sure','Süre','Fransızca: durée','Bergson’da saatin ölçtüğü dilimlere bölünemeyen, içten yaşanan akış.',22);
-  T('tabula-rasa','Tabula rasa','Latince: silinmiş tablet','Zihnin doğuşta boş olduğu düşüncesi. Locke “beyaz kâğıt” benzetmesini kullanır.',14);
+  T('tabula-rasa','Tabula rasa','Latince: silinmiş tablet','Zihnin doğuşta boş olduğu düşüncesi. Locke “beyaz kâğıt” benzetmesini kullanır. Yetenek olmadığını söylemez; hazır bilgi olmadığını söyler.',14);
   T('tasavvuf','Tasavvuf','Arapça','İslam’da Tanrı’yı yaşayarak ve sevgiyle bilmeyi amaçlayan yol; zamanla kapsamlı bir metafizik de geliştirdi.',9);
   T('tasim','Tasım (kıyas)','Yunanca: syllogismos','İki öncülden zorunlu olarak bir sonuç çıkaran akıl yürütme biçimi.',5);
-  T('teleoloji','Teleoloji (erekbilim)','Yunanca: telos, amaç','Olayları amaçlarıyla açıklama. Aristoteles doğada, modern bilim ise daha çok insan eylemlerinde bu açıklamayı kullanır.',5);
+  T('teleoloji','Teleoloji (erekbilim)','Yunanca: telos, amaç','Olayları amaçlarıyla açıklama. Aristoteles doğada, modern bilim ise daha çok insan eylemlerinde bu açıklamayı kullanır. “Neden koşuyorsun?” sorusuna “Otobüse yetişmek için” demek böyle bir açıklamadır.',5);
   T('tin','Tin','Almanca: Geist','Hegel’de yalnız tek kişinin zihni değil; dilde, kurumlarda, sanatta ve tarihte yaşayan ortak düşünsel yaşam.',17);
   T('toz','Töz (cevher)','Yunanca: ousia; Latince: substantia','Var olmak için başka bir şeye dayanmayan asıl gerçeklik. Kimin neyi töz saydığı, metafiziğin tarihini özetler.',5);
   T('tumeller','Tümeller','Latince: universalia','Birçok şey için ortak kullanılan genel kavramlar: insan, kırmızı, adalet. Gerçekten var olup olmadıkları Orta Çağ’ın büyük tartışmasıydı.',10);
@@ -119,7 +119,7 @@
   T('yanlislanabilirlik','Yanlışlanabilirlik','Almanca: Falsifizierbarkeit','Popper’a göre bir savın bilimsel sayılması için hangi gözlemin onu çürüteceğinin söylenebilmesi.',21);
   T('yapisokum','Yapısöküm','Fransızca: déconstruction','Derrida’nın, metinlerin dayandığı karşıtlıkları kendi iç gerilimleriyle açığa çıkaran okuma biçimi.',23);
   T('yasama-dunyasi','Yaşama dünyası','Almanca: Lebenswelt','Bilimsel soyutlamalardan önce içinde yaşadığımız, herkesle paylaştığımız anlamlı gündelik dünya.',22);
-  T('yeter-neden','Yeter neden ilkesi','Latince: principium rationis sufficientis','Leibniz’in, hiçbir şeyin neden öyle olup başka türlü olmadığını açıklayan bir neden olmadan var olmadığı ilkesi.',13);
+  T('yeter-neden','Yeter neden ilkesi','Latince: principium rationis sufficientis','Leibniz’in ilkesi: Her şeyin, neden başka türlü değil de böyle olduğunu açıklayan bir nedeni vardır. Lamba söndüyse “öylesine söndü” demek yetmez.',13);
   T('yonelimsellik','Yönelimsellik','Almanca: Intentionalität','Bilincin her zaman bir şeye yönelmiş, bir şeyin bilinci olması.',22);
   T('zorunlu-varlik','Zorunlu varlık','Arapça: vâcibü’l-vücûd','İbn Sina’da varlığını başkasından almayan, var olmaması düşünülemeyen varlık, yani Tanrı.',8);
 })(ATLAS.sozluk);
